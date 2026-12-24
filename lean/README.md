@@ -1,9 +1,21 @@
+<!-- LIVE-LINKS-START -->
+**Checked by two separate proof checkers: Lean 4 and nanoda. Statements compared with Comparator.**
+
+All main theorems of the paper are proved using only Lean's three standard axioms, with no external results assumed.
+
+| Check | What it tells the reader | Result |
+|---|---|---|
+| Lean 4 | every step of the proofs is correct | passed |
+| nanoda | a second proof checker, written independently, agrees with Lean | passed |
+| Comparator | the theorems that are proved are exactly the ones we state | passed |
+
+Blog & proof news: https://mathpreprints.org/u/davegoel/lean/repo/paper_phase-separated-state-hubbard-doping-energy-two-dimensions/
+<!-- LIVE-LINKS-END -->
+
 # Lean 4 formalization: Splitting into Two Magnetic Phases Minimizes the Hubbard Doping Energy in Two Dimensions to Leading Order at Strong Repulsion and Light Doping
 
 Blog & proof news: https://mathpreprints.org/u/davegoel/lean/repo/paper_phase-separated-state-hubbard-doping-energy-two-dimensions/
 
-<!-- LIVE-LINKS-START -->
-<!-- LIVE-LINKS-END -->
 
 Checked with lake comparator and nanoda.
 
