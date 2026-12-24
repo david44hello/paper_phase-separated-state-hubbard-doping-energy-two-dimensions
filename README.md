@@ -1,31 +1,44 @@
 # Splitting into Two Magnetic Phases Minimizes the Hubbard Doping Energy in Two Dimensions to Leading Order at Strong Repulsion and Light Doping
 
 **Author:** Dave Goel ([ORCID 0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))  
-**Version:** `v1` (2026-12-24)  
+**Version:** `v2` (2026-12-24)  
 **Permanent record:** https://mathpreprints.org/DZRNS.CQTFG  
-**Preprint (Zenodo, v1):** https://doi.org/10.5281/zenodo.25584891  
+**Preprint (Zenodo, v2):** https://doi.org/10.5281/zenodo.25610769  
 **All versions (Zenodo):** https://doi.org/10.5281/zenodo.25584890
 
 ## Abstract
 
-We study the Hubbard model on the square lattice at strong repulsion and low hole density. At infinite repulsion we show that in the thermodynamic limit, and to leading order in the density, no quantum state has a lower kinetic energy than the fully polarized one. If, again in the thermodynamic limit, the repulsion U tends to infinity and the hole density to zero on the critical scale U^(-1/2), we determine the energy per doped hole and the weight of the ferromagnetic phase to leading order, for all scaled densities strictly between zero and the critical value at which this phase fills the lattice. Both agree with the picture of Emery, Kivelson and Lin, in which a fully polarized metal coexists with an undoped antiferromagnet. An earlier paper treats the cubic lattice, but its method does not reach two dimensions. Two new tools are needed here. The first is an inequality for textures with the sharp constant. If a unit vector χ(x) in C^2 depends on a point x of the plane, the sum of the absolute values of the negative eigenvalues of -(∇ + iA)^2 + αW - μ, with the Berry connection A of χ and the squared norm W of the part of its gradient that is perpendicular to χ, in a domain of finite area with Dirichlet conditions, is bounded by the classical value with the constant one for α ≥ 0.466. The proof uses time reversal, and reduces the statement to the positivity of an explicit function of one variable, which we verify with interval arithmetic. The second is a cancellation: the quantum uncertainty of the direction of the spins in a block of the lattice telescopes along a line.
+When a few electrons are taken out of an antiferromagnet with strong repulsion, the holes may gather in a ferromagnetic region and leave the rest undoped. In 1990 Emery, Kivelson and Lin calculated the energy of such a state for the t-J model. This is an upper bound, and it remained open whether another state has lower energy. We prove for the Hubbard model on the square lattice that, to leading order, no state has lower energy: the first correction to the energy -4t of each hole is exactly theirs, with J = 4t^2/U. This holds in the thermodynamic limit, for repulsion U → ∞ and a hole density of order U^(-1/2) at which the ferromagnetic region does not fill the lattice. In the ground states, a small window at a random place then shows a ferromagnet or an antiferromagnet, with the probabilities of the state of 1990. Many separate ferromagnetic regions are not excluded. At infinite repulsion, also in the thermodynamic limit, no state of a dilute gas of holes has a lower kinetic energy than the polarized one, to leading order in the density. The proof uses a new inequality for fermions in a turning spin background and is partly computer-assisted.
+
+## Lean 4 Verification
+
+Lean 4 source: https://github.com/david44hello/paper_phase-separated-state-hubbard-doping-energy-two-dimensions/tree/main/lean (the main theorems are checked with lake comparator using nanoda 0.4.32). All main theorems (Theorems 1.1, 1.2, 1.3, 2.1 and 5.3) are proved in Lean, with no step of this paper and no result of the literature assumed. This includes the statement after Theorem 1.2 on the thermodynamic limit at fixed δ and U (without the claim that this first limit exists), and Proposition 5.6, which the paper verifies with a computer. The Lean proof does not use the programs of the paper: it has a computation of its own, which Lean's kernel checks. The results of the three earlier papers of the author (doi:10.5281/zenodo.25442552, doi:10.5281/zenodo.25581877 and doi:10.5281/zenodo.25583913) that the proofs use are proved in Lean as well. In Theorem 1.3 the numbers λ_j are the values of the variational principle. The lemmas and propositions are proved in the form that the main theorems need. Not formalized: Lemmas B.3 and E.2 and the general form of Lemma E.1, which the Lean proof does not need, that the λ_j are the eigenvalues of the operator, the energy for ρ_* ≤ c < 1 (after Theorem 1.2), Remark 5.4, the limit of the pair function for large |K| and its table, the values that the paper gives as decimals, and the other remarks.
+
+Theorem numbers as in version 2 of the paper.
+
+Blog and proof news: https://mathpreprints.org/u/davegoel/lean/repo/paper_phase-separated-state-hubbard-doping-energy-two-dimensions/
 
 ## Contents
 
-- `paper/phase_separated_state_hubbard_doping_energy_two_dimensions_v1.pdf`: the paper (v1, 31 pages).
-- `paper/phase_separated_state_hubbard_doping_energy_two_dimensions_v1.tex`: its LaTeX source.
+- `paper/phase_separated_state_hubbard_doping_energy_two_dimensions_v2.pdf`: the paper (v2, 43 pages).
+- `paper/phase_separated_state_hubbard_doping_energy_two_dimensions_v2.tex`: its LaTeX source.
+- `paper/fig_fraction.pdf, paper/fig_energy.pdf, paper/fig_mechanism.pdf, paper/fig_pair.pdf, paper/fig_cells.pdf`: the figures.
+- `lean/`: the Lean 4 formalization.
 - `SHA256SUMS`: checksums of the files.
+
+Earlier versions remain available at their tags.
 
 ## License
 
 - The paper (`paper/`): Copyright (C) Dave Goel 2026–now. All rights reserved.
+- The Lean 4 files and the documentation of this repository: Copyright (C) Dave Goel 2026–now. Apache License, Version 2.0.
 
 <!-- TIMESTAMP_PROOFS_START -->
 ## Cryptographic Timestamp Proofs
 
 Independent RFC 3161 and OpenTimestamps (Bitcoin blockchain) cryptographic timestamp proofs for each public release:
 
-- **`v1`** — [`timestamps/v1/TIMESTAMP_PROOF.md`](timestamps/v1/TIMESTAMP_PROOF.md) | signed manifest [`timestamps/v1/SHA256SUMS.txt`](timestamps/v1/SHA256SUMS.txt) (3 files: PDF, TeX source, source archive) | RFC 3161 (DigiCert): `2026-12-24 01:00:21 UTC` (verified) | Bitcoin (OpenTimestamps): **Confirmed in Bitcoin block #981373** (`2026-12-24 01:36:02 UTC`)
+- **`v1`** — [`timestamps/v1/TIMESTAMP_PROOF.md`](https://github.com/david44hello/paper_phase-separated-state-hubbard-doping-energy-two-dimensions/blob/main/timestamps/v1/TIMESTAMP_PROOF.md) | signed manifest [`timestamps/v1/SHA256SUMS.txt`](https://github.com/david44hello/paper_phase-separated-state-hubbard-doping-energy-two-dimensions/blob/main/timestamps/v1/SHA256SUMS.txt) (3 files: PDF, TeX source, source archive) | RFC 3161 (DigiCert): `2026-12-24 01:00:21 UTC` (verified) | Bitcoin (OpenTimestamps): **Confirmed in Bitcoin block #981373** (`2026-12-24 01:36:02 UTC`)
 
 Each proof certifies its own signed `timestamps/<version>/SHA256SUMS.txt` manifest (distinct from any repository root `SHA256SUMS` file), listing the exact files covered by that release timestamp.
 

@@ -1,0 +1,30 @@
+{
+  "challenge_module": "RegistryChallenge",
+  "solution_module": "RegistrySolution",
+  "definition_names": [],
+  "theorem_names": [
+    "HubbardPlane.theorem_1_1",
+    "HubbardPlane.theorem_1_2_energy",
+    "HubbardPlane.theorem_1_2_states",
+    "HubbardPlane.theorem_1_2_energy_iterated",
+    "HubbardPlane.theorem_1_2_states_iterated",
+    "HubbardPlane.theorem_1_3",
+    "HubbardPlane.theorem_2_1",
+    "HubbardPlane.theorem_5_3_continuum",
+    "HubbardPlane.theorem_5_3_lattice",
+    "HubbardPlane.prop_5_6",
+    "HubbardDoping.eInfty_genuine",
+    "HubbardDoping.scalingSequence_exists",
+    "HubbardDoping.section_1_3_undoped_energy",
+    "HubbardDoping.section_1_3_minimal_energy",
+    "HubbardCoexistence.section_1_1_exchange_density",
+    "HubbardCoexistence.joint_limits_exist",
+    "HubbardCoexistence.iterated_limits_exist"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}
